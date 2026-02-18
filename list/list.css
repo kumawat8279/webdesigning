@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+}
+
+.list1{
+    /* color: aqua; */
+    /* background-color: brown; */
+    /* margin: 10px; */
+    /* list-style-type: upper-roman; */
+}
+
+li{
+    background-color: blueviolet;
+    margin: 10px;
+}
+
+
+.list2{
+    list-style-type: none;
+}
+
+
+h1{
+    background-color: chartreuse;
+    display: inline;
+}
+
+a{
+    background-color: yellowgreen;
+    display: block;
+}
+
+
+
+.list3{
+    background-color: blue;
+}
+
+li{
+    display: inline-block;
+    padding: 20px 10px;
+}
+
+h3{
+    display: none;
+}

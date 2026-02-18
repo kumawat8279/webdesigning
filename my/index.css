@@ -1,0 +1,7 @@
+#tech{
+    border: 2px solid yellow;
+    width: 50%;
+    height: 60px;
+    overflow: auto;
+    margin-bottom: 10%;
+}
