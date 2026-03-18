@@ -1,0 +1,1015 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+.container {
+    width: 100%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* nav1-------------------- */
+.nav1 {
+    padding: 20px 0;
+    background-color: rgba(219, 211, 211, 0.715);
+    
+}
+
+.nav1 .nav1-in {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav1 .nav1-in .left i {
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    display: inline-flex;
+    width: 30px;
+    height: 30px;
+}
+
+
+.nav1 .nav1-in .right p:hover {
+    cursor: pointer;
+}
+
+.nav1 .nav1-in .left i:hover {
+    color: orange;
+    cursor: pointer;
+}
+
+.nav1 .nav1-in .right p {
+    display: inline;
+    margin: 0 5px;
+
+}
+
+.nav1 .nav1-in .right p i {
+    color: orange;
+}
+
+/* nav2------------- */
+
+.nav2 {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index:100 ;
+    z-index: 100;
+    background-color: white;
+}
+
+.nav2 .nav2-in {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav2 .nav2-in .left h1 {
+    cursor: pointer;
+}
+
+.nav2 .nav2-in .right li {
+    display: inline-block;
+    padding: 10px 20px;
+    text-transform: capitalize;
+}
+
+.nav2 .nav2-in .right li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.nav2 .nav2-in .right li a:hover {
+    cursor: pointer;
+    color: orange;
+}
+.nav2 .nav2-in .right .orange-home a{
+    color: orange;
+}
+
+
+/* slider--------------- */
+.slider {
+    background-image: url(../website/images/image1.jpg);
+    color: white;
+    padding: 150px 0;
+    background-position: -260px -90px;
+}
+
+.slider .text {
+    width: 45%;
+}
+
+.slider .text p {
+    margin: 20px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: 18px;
+
+}
+
+.slider .text h1 {
+    font-size: 80px;
+}
+
+.slider .text .btn1 {
+    padding: 15px 27px;
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+    text-transform: capitalize;
+}
+
+.slider .text .btn1:hover {
+    background-color: white;
+    color: black;
+}
+
+.slider .text .btn2 {
+    padding: 15px 30px;
+    border: 2px solid white;
+    background-color: white;
+    color: black;
+    text-transform: capitalize;
+}
+
+.slider .text .btn2:hover {
+    background-color: transparent;
+    color: white;
+
+}
+
+/* product------------- */
+.product {
+    margin: 20px 0;
+}
+
+.product .text {
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    line-height: 25px;
+
+}
+
+.product .text h1 {
+    margin: 20px 0;
+    font-size: 40px;
+}
+
+.product .text h4 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgba(203, 200, 200, 0.795);
+}
+
+.product .text p {
+    color: gray;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.product .product-in {
+    margin: 60px;
+}
+
+.product .product-in img {
+    width: 100%;
+    max-width: 500px;
+}
+
+.product .product-in .box1 {
+    text-align: center;
+    width: 32%;
+    margin-bottom: 50px;
+}
+
+.product .product-in .box1 .btn1 {
+    background-color: black;
+    padding: 10px 20px;
+    color: white;
+    text-transform: capitalize;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.product .product-in .box1 .btn1:hover {
+    background-color: white;
+    color: black;
+}
+
+.product .product-in .box1 .btn2 {
+    background-color: white;
+    padding: 10px 20px;
+    color: black;
+    border: 2px solid black;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.product .product-in .box1 .btn2:hover {
+    background-color: black;
+    color: white;
+}
+
+.product .product-in {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.product .product-in p,
+.product .product-in h3 {
+    margin: 20px 0;
+}
+
+.product .product-in p {
+    color: rgb(174, 170, 170);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.product .product-in .box1 .star .str i:hover {
+    cursor: pointer;
+
+}
+
+.product .product-in .box1 .star {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0 80px;
+}
+
+.product .product-in .box1 .star .str i {
+    color: goldenrod;
+}
+
+.product .product-in .box1 .star .heart i:hover {
+    color: red;
+    cursor: pointer;
+}
+
+.product .product-in h3:hover {
+    color: orange;
+    cursor: pointer;
+}
+
+.product .product-in .box1:hover img {
+    transform: scale(1.2);
+    transition: all 1s;
+    outline: 4px solid orange;
+    outline-offset: -40px;
+}
+
+
+
+.product .product-in .box1 .image {
+    overflow: hidden;
+}
+
+.nav3 {
+    background-image: url(../website/images/image1.jpg);
+    padding: 130px 0;
+    background-position: -280px -160px;
+}
+
+.nav3 .text {
+    width: 50%;
+    text-align: center;
+    margin: auto;
+    color: white;
+}
+
+.nav3 .text input {
+    margin: 22px 0;
+    padding: 10px 140px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+
+
+}
+
+.nav3 .text h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+}
+
+.nav3 .text button {
+    padding: 10px 25px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    font-weight: bolder;
+    margin-left: -5px;
+}
+
+.nav3 .text button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+
+}
+
+.nav3 .text p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 23px;
+}
+
+.featured {
+    padding: 50px 0px;
+    background-color: #f3f3f3f0;
+
+}
+
+
+.featured .awesome {
+    width: 50%;
+    text-align: center;
+    margin: auto;
+    background-color: #f3f3f3f0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.featured .awesome h3 {
+    text-transform: uppercase;
+    margin: 10px 0;
+    color: gray;
+}
+
+.featured .awesome p {
+    color: gray;
+    margin: 10px 0;
+}
+
+.featured .abt {
+    display: flex;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.featured .abt .image img {
+    width: 100%;
+    max-width: 500px;
+}
+
+.featured .abt .image,
+.featured .abt .textbox {
+    width: 45%;
+}
+
+.featured .abt .textbox {
+    position: relative;
+    margin: 30px;
+    padding: 40px 20px;
+    width: 40%;
+}
+
+.featured .abt .textbox p {
+    color: gray;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.featured .abt .textbox .back {
+    position: absolute;
+    top: 20px;
+    font-size: 100px;
+    z-index: -1;
+    color: #c3c6ca6a;
+
+}
+
+.featured .abt .textbox .back {
+    color: #c3c6ca6a;
+
+}
+
+.featured .abt .textbox h4 {
+    padding: 10px 0;
+
+}
+
+.featured .abt .textbox .btn .btn1 {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    text-transform: uppercase;
+    padding: 8px 15px;
+}
+
+.featured .abt .textbox .btn .btn1:hover {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.featured .abt .textbox .btn .btn2 {
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    text-transform: uppercase;
+    padding: 8px 15px;
+}
+
+.featured .abt .textbox .btn .btn2:hover {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.abt {
+    display: flex;
+}
+
+/* about------------ */
+
+.about .about-in .left {
+    width: 60%;
+    position: relative;
+    padding: 50px 0;
+}
+
+.about .about-in .right {
+    width: 20%;
+}
+
+.about .about-in .left img {
+    width: 100%;
+    max-width: 700px;
+}
+
+.about .about-in {
+    display: flex;
+    justify-content: space-around;
+}
+
+.about .about-in .right {
+    margin: auto;
+    text-align: left;
+}
+
+.about .about-in .right h1 {
+    margin: 15px 0;
+    font-size: 35px;
+}
+
+.about .about-in .right p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: gray;
+    line-height: 30px;
+}
+
+.about .about-in .right h3 {
+    color: gray;
+}
+
+.about .about-in .right button {
+    margin-top: 20px;
+    padding: 8px 20px;
+    background-color: black;
+    color: white;
+    font-weight: bolder;
+}
+
+.about .about-in .right button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+
+}
+
+.about .about-in .left .text {
+    background-color: rgb(126, 215, 126);
+    color: white;
+    position: absolute;
+    bottom: -10px;
+    right: -30px;
+    padding: 20px;
+
+}
+
+.about .about-in .left .text h1 {
+    font-size: 50px;
+}
+
+.about .about-in .left .text p {
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.team .team-leader {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.team .team-leader h4 {
+    color: rgb(174, 171, 171);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.team .team-leader h1 {
+    font-size: 50px;
+    text-transform: capitalize;
+}
+
+/* leadership------------- */
+
+.leadership.leads {
+    display: flex;
+
+}
+
+.team .leads .box1 {
+    width: 32%;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.team .leads .box1 .image img {
+    width: 70%;
+    max-width: 500px;
+}
+
+.container .leads {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.team .leads .box1 h4 {
+    color: gray;
+    margin: 13px 0;
+
+}
+
+.team .leads .box1 h5 {
+    color: rgba(167, 163, 163, 0.708);
+    margin: 13px 0;
+}
+
+.team .leads .box1 p {
+    color: gray;
+    line-height: 25px;
+    margin-bottom: 13px;
+}
+
+.team .leads .box1 .icons i {
+    cursor: pointer;
+    background-color: gray;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.team .leads .box1 .icons i:hover{
+    background-color: black;
+}
+
+
+.special {
+    background-image: url(../website/images/image1.jpg);
+    text-align: center;
+    padding: 70px 0;
+    background-position: -350px -90px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.special .text {
+    width: 50%;
+    margin: auto;
+}
+
+.special .text h4 {
+    color: rgb(133, 129, 129);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+
+}
+
+.special .text h1 {
+    color: white;
+    margin: 20px 0;
+    font-size: 40px;
+}
+
+.special .text p {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 20px;
+    font-size: 19px;
+    margin-bottom: 20px;
+
+}
+
+.special .boxes {
+    display: flex;
+    font-size: 40px;
+    color: #46ddb0;
+
+
+}
+
+.special .boxes p {
+    color: gray;
+    font-size: 18px;
+    padding-top: 20px;
+}
+
+.special .boxes .box1 {
+    width: 20%;
+    background-color: white;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin: 20px 10px;
+    padding: 20px 0px;
+
+}
+
+.special button {
+    padding: 18px 45px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    text-transform: uppercase;
+    font-weight: bolder;
+    margin-top: 20px;
+}
+
+.special button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+/* nav4-------------------- */
+.nav4 {
+
+    padding: 40px 0;
+    background-color: #fef7f7;
+
+}
+
+.nav4 .text {
+    text-align: center;
+}
+
+.nav4 .text h4 {
+
+    color: rgb(133, 129, 129);
+    letter-spacing: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.nav4 .text h1 {
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 20px;
+}
+
+.nav4 .offer .box1 i {
+    color: orange;
+    font-size: 40px;
+}
+
+.nav4 .offer {
+    display: flex;
+    width: 30%;
+}
+
+.nav4 .boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.nav4 .boxes h3,
+p {
+    color: gray;
+}
+
+.nav4 .boxes h3 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.nav4 .boxes p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.nav4 .boxes .offer .offer-text p {
+    margin: 20px 0;
+    line-height: 30px;
+}
+
+.nav4 .boxes .offer .offer-text {
+    padding-left: 20px;
+}
+
+.nav4 .boxes .offer .offer-text .orange {
+    color: orange;
+}
+
+.nav4 .boxes .offer .offer-text .orange:hover {
+    color: orangered;
+    cursor: pointer;
+}
+
+.nav4 .boxes .offer {
+    margin: 50px 0;
+}
+
+/* .terminal-------------- */
+.terminal {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.terminal .image img {
+    width: 30%;
+    max-width: 200px;
+    border-radius: 50%;
+    padding: 40px 0;
+}
+
+
+.terminal .text h4 {
+    color: gray;
+    letter-spacing: 3px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.terminal .text h1 {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.terminal .text p {
+    width: 60%;
+    text-align: center;
+    margin: auto;
+    font-style: italic;
+    line-height: 1.6;
+    font-size: 28px;
+}
+
+.terminal .text .name {
+    color: black;
+    font-size: 20px;
+    padding: 20px 0;
+    font-weight: bolder;
+}
+
+/* nav5--------------- */
+
+.nav5 {
+    padding: 100px 0;
+}
+
+.nav5 h4 {
+    color: gray;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav5 h1 {
+    font-weight: bolder;
+    font-size: 40px;
+    text-align: center;
+}
+
+.nav5 .image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.nav5 .nav5-box {
+    padding-top: 60px;
+}
+
+.nav5 .box1 {
+    width: 30%;
+}
+
+.nav5 .box1 .text .p1 {
+    color: black;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 20px 0;
+}
+
+.nav5 .box1 .text .p2 span {
+    color: orangered;
+    cursor: pointer;
+}
+
+.nav5 .box1 .text .p3 {
+    margin: 25px 0;
+    line-height: 1.7;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+}
+
+.nav5 .box1 .text h3 {
+    color: orangered;
+    cursor: pointer;
+}
+
+.nav5 .nav5-box {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* form-------------- */
+
+.contact {
+    background-color: rgba(223, 217, 217, 0.406);
+    padding: 40px 0;
+
+}
+
+.contact .text {
+    text-align: center;
+}
+
+.contact .text h4 {
+    color: gray;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact .text h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+
+}
+
+.contact .contact-in {
+    width: 50%;
+    background-color: white;
+    margin: auto;
+    padding: 50px 50px;
+    text-transform: capitalize;
+
+}
+
+.contact-in h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    padding-bottom: 20px;
+}
+
+
+.contact .contact-in .first-last {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+
+}
+
+.contact .contact-in .first-name {
+    width: 47%;
+}
+
+.contact .contact-in .last-name {
+    width: 47%;
+}
+
+.contact .contact-in input {
+    padding: 10px 0;
+    width: 100%;
+}
+
+.contact .contact-in .email {
+    padding: 15px 0;
+}
+
+.contact .contact-in .sub {
+    padding: 15px 0;
+}
+
+.contact .contact-in textarea {
+    width: 100%;
+    height: 150px;
+    color: gray;
+    margin-bottom: 10px;
+   
+}
+
+.contact .contact-in button {
+    background-color: black;
+    color: white;
+    padding: 15px 25px;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+.contact .contact-in button:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+/* nav6-------------------- */
+
+.nav6{
+    padding: 130px 0;
+    text-transform: capitalize;
+   
+}
+.nav6 .nav6-box{
+    display: flex;
+    justify-content: space-between;
+}
+.nav6 .nav6-box .box1{
+    width: 23%;
+}
+.nav6 .nav6-box .box1 p{
+    padding: 10px 0;
+    line-height: 1.7;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.nav6 .nav6-box .box2 li{
+    list-style: none;
+    padding: 10px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: gray;
+} 
+
+.nav6 .nav6-box .box3 i{
+    padding: 10px;
+    margin-left: 10px;
+    background-color: none;
+    color: gray;
+    font-size: 20px;
+
+   
+   
+}
+
+
+.nav6 .nav6-box .box4 .image{
+    padding: 10px 0;
+}
+
+.nav6 .nav6-box .box4 p{
+    padding: 10px 0;
+}
+
+.nav6 .nav6-box .box4 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    
+}
+
+.nav6 .nav6-box .box4 p{
+    color: black;
+    font-weight: bolder;
+}
+.nav6 .nav6-box .box4 button{
+    padding: 7px 20px ;
+    color: white;
+    background-color: black;
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+
+.nav6 .nav6-box .box4 button:hover{
+    color: black;
+    background-color: white;
+}
+
+.nav6 .nav6-box .box3 i:hover{
+    color: black;
+    cursor: pointer;
+}
+
+
+.nav6 .nav6-box .image img{
+    max-width: 260px;
+}
+
+.last-para{
+    text-align: center;
+    margin: 50px 0;
+    font-family: Arial, Helvetica, sans-serif;
+}

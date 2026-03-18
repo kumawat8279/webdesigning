@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav1 {
+    display: flex;
+    justify-content: space-between;
+    background-color: lightgray;
+    padding: 10px 30px;
+    color: gray;
+}
+
+.nav1 .box2 p {
+    display: inline;
+    padding: 10px;
+    color: gray;
+}
+
+.nav1 .box2 p i {
+    margin-right: 5px;
+    color: orange;
+}
+.nav2 button:hover{
+    cursor: pointer;
+}
+.nav2 li:hover{
+    cursor: pointer;
+}
+
+.nav2 {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+
+.nav2 img {
+    width: 90px;
+}
+
+.nav2 .home li {
+    /* display: flex; */
+    display: inline;
+    margin: 15px;
+}
+
+.nav2 .btn button {
+    background-color: orange;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50px;
+    border: none;
+}
+
+
+.img2 {
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/019/892/358/small_2x/businessman-analyzing-company-growth-future-business-growth-arrow-graph-development-to-achieve-goals-business-outlook-financial-data-for-long-term-investment-photo.jpg);
+    text-align: center;
+    padding: 150px 0;
+
+}
+.img2 h1{
+    font-size: 50px;
+    color: white;
+}
+.img2 p{
+    color: white;
+    font-size: 20px;
+    margin: 25px 0;
+}
+
+.img2 .btn1{
+    background-color: orange;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+}
+.img2 .btn2{
+    padding: 12px 25px;
+    border: 2px solid orange;
+    border-radius: 50px;
+
+}
+.img2 button:hover{
+    cursor: pointer;
+}
+.footer{
+    text-align: center;
+    padding: 100px 0;
+}
+.footer h1{
+    margin-bottom: 7px;
+}
+
+.footer p{
+    color: gray;
+}

@@ -1,0 +1,40 @@
+/* .fix{
+    position: fixed;
+    background-color: bisque; */
+    /* display: inline-block; */
+    /* display: inline-flex;
+    width: 80%;
+    gap: 2rem;
+    
+} */
+/* .main{
+    position: relative;
+}
+.box1{
+    background-color: gray;
+    padding: 50px;
+    
+}
+.box2{
+    background-color: antiquewhite;
+    padding: 50px;
+}
+.box3{
+    background-color: brown;
+    width: 17%;
+    height: 100px;
+    position: absolute;
+    top: 0;
+} */
+.color{
+    
+    padding:100px ;
+    /* background-image: linear-gradient(to left, red,blue,yellow,green,); */
+     /* background-image: linear-gradient(110deg, red,blue,yellow,green,); */
+
+      background-image: repeating-linear-gradient( blue,yellow,green ,rgb(219, 141, 154) );
+      border-radius: 100%;
+      text-align: center;
+      color: darkblue;
+      font-weight: 900;
+}
